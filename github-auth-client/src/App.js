@@ -1,25 +1,24 @@
-import React from "react";
-import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
-import GitHubLogin from "./GitHubLogin";
-import OAuthCallback from "./OAuthCallback";
+import logo from './logo.svg';
+import './App.css';
 
 function App() {
   return (
-    <BrowserRouter>
-      <div style={{ padding: 16 }}>
-        <div style={{ display: "flex", gap: 12, alignItems: "center" }}>
-          <Link to="/">Home</Link>
-          <GitHubLogin />
-        </div>
-
-        <hr />
-
-        <Routes>
-          <Route path="/" element={<div>Click “Login with GitHub”.</div>} />
-          <Route path="/oauth/callback" element={<OAuthCallback />} />
-        </Routes>
-      </div>
-    </BrowserRouter>
+    <div className="App">
+      <header className="App-header">
+        <img src={logo} className="App-logo" alt="logo" />
+        <p>
+          Edit <code>src/App.js</code> and save to reload.
+        </p>
+        <a
+          className="App-link"
+          href="https://reactjs.org"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Learn React
+        </a>
+      </header>
+    </div>
   );
 }
 
